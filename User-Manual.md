@@ -2,23 +2,33 @@
 
 ## Quick start
 
+### Help
+> \h
+
 ### Create database
 > create database <name>
 
 ### List Databases
 > \l
+or
+> show databases
 
 ### Connect to a database
 > use <name>
 
 ### Describe database
 > \db <name>
+or
+> describe database <name>
+
 
 ### Create table
 > create table <name> (<fieldname> <datatype>, <fieldname>, <datatype>....)
 
 ### Describe table
 > \dt <name>
+or
+> describe <name>
 
 ### Insert new row
 > insert into <name> (<fieldname>,<fieldname>...) values (<value1>, value2>...)
@@ -38,6 +48,12 @@
 
 ### Alter table
 > Alter table <name> add <fieldname> <datatype>
+
+### Drop table
+> drop table <name>
+
+### Drop database
+> drop database <name>
 
 ## Data Types
 * int
