@@ -43,11 +43,9 @@ or
 
 > select * from _name_
 
-> select * from _name_ limit _num_ offset _num_
-
 > select * from _name_ limit _num_
 
-> select * from _name_ offset _num_
+> select * from _name_ limit _num_ offset _num_
 
 > select _field1_, _field2_ ... from _name_
 
