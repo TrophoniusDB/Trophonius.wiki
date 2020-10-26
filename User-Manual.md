@@ -10,7 +10,9 @@
 
 ### List Databases
 > \l
+
 or
+
 > show databases
 
 ### Connect to a database
@@ -18,7 +20,9 @@ or
 
 ### Describe database
 > \db <name>
+
 or
+
 > describe database <name>
 
 
@@ -27,7 +31,9 @@ or
 
 ### Describe table
 > \dt <name>
+
 or
+
 > describe <name>
 
 ### Insert new row
