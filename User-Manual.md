@@ -19,7 +19,7 @@ or
 > use <name>
 
 ### Describe database
-> \db <name>
+> \db <<dbname>>
 
 or
 
