@@ -19,47 +19,47 @@ or
 > use <name>
 
 ### Describe database
-> \db <<dbname>>
+> \db _dbname_
 
 or
 
-> describe database <name>
+> describe database _name_
 
 
 ### Create table
-> create table <name> (<fieldname> <datatype>, <fieldname>, <datatype>....)
+> create table <name> (_fieldname_ _datatype_, _fieldname_, _datatype_....)
 
 ### Describe table
-> \dt tablename
+> \dt _tablename_
 
 or
 
-> describe tablename
+> describe _tablename_
 
 ### Insert new row
-> insert into <name> (<fieldname>,<fieldname>...) values (<value1>, value2>...)
+> insert into _tablename_ (_fieldname_,_fieldname_...) values (_value1_, _value2_...)
 
 ### Select
 
-> select * from <name>
-> select * from <name> limit <num> offset <num>
-> select * from <name> limit <num> 
-> select * from <name> offset <num>
-> select <field1>, <field2> ... from <name>
-> select <field2>, <field1>... from <name>
-> select * from <name> where <field1> = <value>
-> select * from <name> where <field1> > <value>
-> select * from <name> where <field1> < <value>
-> select * from <name> where <field1> != <value>  
+> select * from _name_
+> select * from _name_ limit _num_ offset _num_
+> select * from _name_ limit _num_
+> select * from _name_ offset _num_
+> select _field1_, _field2_ ... from _name_
+> select _field2_, _field1_... from _name_
+> select * from _name_ where _field1_ = _value_
+> select * from _name_ where _field1_ > _value_
+> select * from _name_ where _field1_ < _value_
+> select * from _name_ where _field1_ != _value_  
 
 ### Alter table
-> Alter table <name> add <fieldname> <datatype>
+> Alter table _name_ add _fieldname_ _datatype_
 
 ### Drop table
-> drop table <name>
+> drop table _name_
 
 ### Drop database
-> drop database <name>
+> drop database _name_
 
 ## Data Types
 * int
