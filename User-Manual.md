@@ -6,7 +6,7 @@
 > create database <name>
 
 ### List Databases
-< \l
+> \l
 
 ### Connect to a database
 > use <name>
@@ -34,6 +34,7 @@
 > select * from <name> where <field1> = <value>
 > select * from <name> where <field1> > <value>
 > select * from <name> where <field1> < <value>
+> select * from <name> where <field1> != <value>  
 
 ### Alter table
 > Alter table <name> add <fieldname> <datatype>
@@ -47,10 +48,6 @@
 * datetime
 
 
-
-
-
-> select * from <name> where <field1> != <value>  
 
 
 
