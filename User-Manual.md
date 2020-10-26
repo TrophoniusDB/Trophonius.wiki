@@ -6,7 +6,7 @@
 > \h
 
 ### Create database
-> create database <name>
+> create database _name_
 
 ### List Databases
 > \l
