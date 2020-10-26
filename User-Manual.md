@@ -72,12 +72,19 @@ or
 
 ## Data Types
 * int
-* decimal
+> 32 bit Integer 
+* bigint
+> 64 bit Integer
 * float
+> >Single precision decimal
+* decimal
+> Double precision decimal
 * text
+> All text or String fields - includes types char and varchar
 * date
+> Date without time. Format: yyyy-mm-dd
 * datetime
-
+> Date with time. Format: YYYY-MM-DDThh:mm:ss
 
 
 ## Other commands
@@ -85,8 +92,15 @@ or
 ### Toggle timing on/off
 > \timing
 
+Timing shows the execution time in milliseconds for select statementes, imports from sql file etc.
+
 ### Show loggs
 > \logg
+
+### Import insert statements from file to a table in the current database
+< \i _filename_
+
+The file must consist of one complete insert statement per line.
 
 ### Exit program 
 > \q
