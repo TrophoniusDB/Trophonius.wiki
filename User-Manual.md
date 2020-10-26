@@ -49,6 +49,17 @@
 
 
 
+## Other commands
+
+### Toggle timing on/off
+> \timing
+
+### Show loggs
+> \logg
+
+### Exit program 
+> \q
+
 
 
 
