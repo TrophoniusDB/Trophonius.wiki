@@ -30,11 +30,11 @@ or
 > create table <name> (<fieldname> <datatype>, <fieldname>, <datatype>....)
 
 ### Describe table
-> \dt <name>
+> \dt tablename
 
 or
 
-> describe <name>
+> describe tablename
 
 ### Insert new row
 > insert into <name> (<fieldname>,<fieldname>...) values (<value1>, value2>...)
