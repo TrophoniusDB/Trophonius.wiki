@@ -16,14 +16,14 @@ or
 > show databases
 
 ### Connect to a database
-> use <name>
+> use _dbname_
 
 ### Describe database
 > \db _dbname_
 
 or
 
-> describe database _name_
+> describe database _dbname_
 
 
 ### Create table
