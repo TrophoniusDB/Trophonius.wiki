@@ -1,0 +1,58 @@
+# User Manual - version 0.1.8
+
+## Quick start
+
+### Create database
+> create database <name>
+
+### List Databases
+< \l
+
+### Connect to a database
+> use <name>
+
+### Describe database
+> \db <name>
+
+### Create table
+> create table <name> (<fieldname> <datatype>, <fieldname>, <datatype>....)
+
+### Describe table
+> \dt <name>
+
+### Insert new row
+> insert into <name> (<fieldname>,<fieldname>...) values (<value1>, value2>...)
+
+### Select
+
+> select * from <name>
+> select * from <name> limit <num> offset <num>
+> select * from <name> limit <num> 
+> select * from <name> offset <num>
+> select <field1>, <field2> ... from <name>
+> select <field2>, <field1>... from <name>
+> select * from <name> where <field1> = <value>
+> select * from <name> where <field1> > <value>
+> select * from <name> where <field1> < <value>
+
+### Alter table
+> Alter table <name> add <fieldname> <datatype>
+
+## Data Types
+* int
+* decimal
+* float
+* text
+* date
+* datetime
+
+
+
+
+
+> select * from <name> where <field1> != <value>  
+
+
+
+
+
