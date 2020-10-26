@@ -42,14 +42,23 @@ or
 ### Select
 
 > select * from _name_
+
 > select * from _name_ limit _num_ offset _num_
+
 > select * from _name_ limit _num_
+
 > select * from _name_ offset _num_
+
 > select _field1_, _field2_ ... from _name_
+
 > select _field2_, _field1_... from _name_
+
 > select * from _name_ where _field1_ = _value_
+
 > select * from _name_ where _field1_ > _value_
+
 > select * from _name_ where _field1_ < _value_
+
 > select * from _name_ where _field1_ != _value_  
 
 ### Alter table
