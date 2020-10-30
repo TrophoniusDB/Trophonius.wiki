@@ -25,6 +25,22 @@ or
 
 > describe database _dbname_
 
+or, if already connected to a database
+
+> \db
+
+### Describe database with table structures
+
+> \db+ _dbname_
+
+or
+
+> describe full database _dbname_
+
+or, if already connected to a database
+
+> \db+
+
 
 ### Create table
 > create table <name> (_fieldname_ _datatype_, _fieldname_, _datatype_....)
